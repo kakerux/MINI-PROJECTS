@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/project/signup.css">
+    <style>
+        .error {
+  color: red;
+  font-size: 13px;
+}
+input {
+  margin-bottom: 5px;
+  padding: 5px;
+  width: 200px;
+}
+
+    </style>
+</head>
+<body>
+    
+    <div id="container">
+    <form id="form1">
+       
+        <h1>Signup</h1>
+        <small id="nameError" class="error"></small><br>
+        <input type="text" id="name" placeholder="Enter Your Name"><br>
+        
+        <small id="emailError" class="error"></small><br>
+        <input type="email" id="email" placeholder="Enter Your Email"><br>
+        
+        <small id="passwordError" class="error"></small><br>
+        <input type="password" id="pass" placeholder="Create A Password"><br>
+        
+        
+        <input type="submit" onclick="return storedata()" value= "SIGN UP" class="submit">
+
+        <p>already have an account? <a href="/project/login.html">login</a></p>
+        
+    </form>
+    </div>
+
+
+
+
+
+    <script src="file.js"></script>
+</body>
+</html>

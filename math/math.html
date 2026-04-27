@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .dice{
+            transition: transform 0.3s ease;
+        }
+
+        .roll-animation{
+            animation: roll 0.5s ease;
+        }
+
+        @keyframes roll{
+            0% {transform: rotate(0deg) scale(1) ;}
+            25% {transform: rotate(90deg) scale(1.2) ;}
+            50% {transform: rotate(180deg) scale(1) ;}
+            75% {transform: rotate(270deg) scale(1.2) ;}
+            100% {transform: rotate(360deg) scale(1) ;}
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+
+        <div style="display: flex; margin: 30px; padding: 20px;">
+<div id="dice1" style="margin-right: 29px;"> 
+<img src="/dice.png" alt="" width="100px" height="100px" id="img1" class="dice" style="display: block;">
+<img src="/dice (1).png" alt="" width="100px" height="100px" id="img2" class="dice" style="display: none;">
+<img src="/dice (2).png" alt="" width="100px" height="100px" id="img3" class="dice" style="display: none;">
+<img src="/dice (3).png" alt="" width="100px" height="100px" id="img4" class="dice" style="display: none;">
+<img src="/dice (4).png" alt="" width="100px" height="100px" id="img5" class="dice" style="display: none;">
+<img src="/dice (5).png" alt="" width="100px" height="100px" id="img6" class="dice" style="display: none;">
+</div>
+
+<div id="dice2">
+<img src="/dice.png" alt="" width="100px" height="100px" id="img7" class="dice" style="display: block;">
+<img src="/dice (1).png" alt="" width="100px" height="100px" id="img8" class="dice" style="display: none;">
+<img src="/dice (2).png" alt="" width="100px" height="100px" id="img9" class="dice" style="display: none;">
+<img src="/dice (3).png" alt="" width="100px" height="100px" id="img10" class="dice" style="display: none;">
+<img src="/dice (4).png" alt="" width="100px" height="100px" id="img11" class="dice" style="display: none;">
+<img src="/dice (5).png" alt="" width="100px" height="100px" id="img12" class="dice" style="display: none;">
+</div>
+</div>
+
+<button onclick="roll();rock()">ROLL</button>
+
+</div>
+    <script src="math.js"></script>
+</body>
+</html>

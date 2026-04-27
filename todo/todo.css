@@ -1,0 +1,110 @@
+/* Reset default margins/paddings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background and layout */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 100px;
+}
+
+/* Outer wrapper */
+div {
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  width: 400px;
+}
+
+/* Input area container */
+.contain {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Input field */
+#Input {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 2px solid #d1d5db;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.2s;
+}
+
+#Input:focus {
+  border-color: #66a6ff;
+  box-shadow: 0 0 6px rgba(102, 166, 255, 0.4);
+}
+
+/* Add button */
+button {
+  background: #66a6ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #4f8de6;
+}
+
+/* List container */
+#list-container {
+  margin-top: 25px;
+}
+
+/* List items */
+#list-container li {
+  background: #f8faff;
+  color: #333;
+  list-style: none;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Buttons inside list items */
+#list-container li button {
+  font-size: 13px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  margin-left: 8px;
+}
+
+/* Edit button */
+#list-container li button:nth-child(2) {
+  background: #facc15;
+  color: #000;
+}
+#list-container li button:nth-child(2):hover {
+  background: #eab308;
+}
+
+/* Delete button */
+#list-container li button:nth-child(3) {
+  background: #ff6b6b;
+}
+#list-container li button:nth-child(3):hover {
+  background: #e63946;
+}

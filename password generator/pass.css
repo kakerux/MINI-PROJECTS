@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  background: #1c1c2b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#cointainer {
+  background: #2b2b42;
+  padding: 25px;
+  width: 350px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.1);
+}
+
+#contain {
+  margin-bottom: 15px;
+}
+
+#pass-contain {
+  width: 90%;
+  padding: 12px;
+  font-size: 18px;
+  background: #fff;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  text-align: center;
+}
+
+#btn button {
+  width: 90%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #00d084;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#btn button:hover {
+  background: #00b76b;
+  transform: translateY(-2px);
+}

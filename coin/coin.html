@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .coin{
+            transition: transform 0.3s ease;
+        }
+
+        .coin-animation{
+            animation: flip 0.5s ease;
+        }
+
+        @keyframes flip{
+            0% {transform: rotateY(0deg) scale(1) ;}
+            25% {transform: rotateY(90deg) scale(1.2) ;}
+            50% {transform: rotateY(180deg) scale(1) ;}
+            75% {transform: rotateY(270deg) scale(1.2) ;}
+            100% {transform: rotateY(360deg) scale(1) ;}
+        }
+    </style>
+</head>
+<body>
+    
+<div >
+<img src="/heads.jpg" alt="" width="100px" height="100px" style="display: block;" id="head" class="coin">
+<img src="/tails.jpg" alt="" width="160px" height="160px" style="display: none;" id="tail" class="coin">
+</div>
+
+<br>
+<button onclick="spin()">SPIN</button>
+
+<div id="result"></div>
+
+
+    <script src="coin.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "hotel": [
+    {
+      "name": "uday",
+      "number": 323232,
+      "adharno": 34343435,
+      "city": "udaypur",
+      "checkin": "24-43-2323",
+      "checkout": "34-34-3434",
+      "people": 5,
+      "price": 500,
+      "id": "a8de"
+    },
+    {
+      "id": "c46f",
+      "name": "nishant",
+      "number": "656454",
+      "adharno": "435543435435",
+      "city": "Pakistan",
+      "checkin": "2025-10-16",
+      "checkout": "2025-10-18",
+      "people": "2",
+      "price": 500
+    },
+    {
+      "id": "393d",
+      "name": "nishant",
+      "number": "3333333333",
+      "adharno": "4534543534",
+      "city": "Bhopal",
+      "checkin": "2025-10-30",
+      "checkout": "2025-11-01",
+      "people": "4",
+      "price": 500
+    }
+  ]
+}
